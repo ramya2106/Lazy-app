@@ -1,0 +1,1 @@
+import{t as e}from"./index-CPL0eafq.js";var t=e();function n(){return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(`h2`,{children:`Dashboard`}),(0,t.jsx)(`p`,{children:`Total Employees: 120`}),(0,t.jsx)(`p`,{children:`Active Projects: 8`}),(0,t.jsx)(`p`,{children:`Pending Tasks: 24`}),(0,t.jsx)(`p`,{children:`Monthly revenue: 4,50,000`})]})}export{n as default};

@@ -1,0 +1,1 @@
+import{t as e}from"./index-CPL0eafq.js";var t=e();function n(){return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(`h2`,{children:`Contact Us`}),(0,t.jsx)(`p`,{children:`Email: support@abccompany.com`}),(0,t.jsx)(`p`,{children:`Phone: +91 98765 43210`}),(0,t.jsx)(`p`,{children:`Location: Chennai, India`})]})}export{n as default};

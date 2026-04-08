@@ -1,0 +1,1 @@
+import{t as e}from"./index-CPL0eafq.js";var t=e();function n(){return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(`h2`,{children:`About us`}),(0,t.jsx)(`p`,{children:`ABC Company is a software training and development organization`}),(0,t.jsx)(`p`,{children:`We provide wen development training projects, and placement support`})]})}export{n as default};

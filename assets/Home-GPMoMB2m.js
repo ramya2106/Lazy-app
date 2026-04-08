@@ -1,0 +1,1 @@
+import{t as e}from"./index-CPL0eafq.js";var t=e();function n(){return(0,t.jsxs)(t.Fragment,{children:[(0,t.jsx)(`h2`,{children:`Home Page`}),(0,t.jsx)(`p`,{children:`Welcome to ABC company Portal`}),(0,t.jsx)(`p`,{children:`Here you can view company info, Contact support, and access dashboard reports.`})]})}export{n as default};
